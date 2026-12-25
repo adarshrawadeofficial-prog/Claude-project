@@ -5,6 +5,7 @@
   "license": "MIT",
   "private": true,
   "scripts": {
+    build:"npm run "build",
     "studio": "remotion studio",
     "typecheck": "tsc --noEmit",
     "new": "node tools/new-reel.mjs",
@@ -32,4 +33,4 @@
     "typescript": "^5.6.0"
   }
 }
-build:npm run build:,
+
